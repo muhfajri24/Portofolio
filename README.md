@@ -1,35 +1,27 @@
-# Muhammad Fajri - Data Scientist Portfolio
+# Muhammad Fajri — Portfolio
 
-Web portfolio Muhammad Fajri yang dibangun dengan Laravel untuk menampilkan arah Data Scientist melalui project machine learning, forecasting, NLP, analytics, dan fondasi backend yang tetap rapi.
+Public website: https://muhfajri24.github.io/Portofolio/
 
-## Yang Diupdate
+The published GitHub Pages site uses the root `index.html`, `style.css`, `script.js`, and `Profile.jpeg`. Laravel files are retained as a separate implementation; they are not executed by GitHub Pages.
 
-- Migrasi dari web statis ke Laravel + Blade
-- JavaScript interaktif tetap dipertahankan untuk language switcher, reveal animation, hero motion, active navigation, dan project filter
-- Palet warna diperbarui menjadi lebih elegan dengan nuansa warm dark dan gold accent
-- Narasi utama kini lebih menonjolkan arah `Data Scientist`
-- Section project disusun ulang agar project data science utama tampil lebih menonjol
+## December 2026 refresh
 
-## Sorotan Project Baru
+- Responsive forest-green editorial layout with a portrait, concise introduction, experience, education, skills, and contact details.
+- Indonesian and English content with 16 curated projects across four disciplines.
+- Selected work: Customer Churn Prediction, TRIPIN, and FinPay API.
+- Category filters, project search, keyboard focus indicators, skip link, and reduced-motion support.
+- Project counts match the displayed collection. Development and simulation status is explicit.
 
-- Customer Churn Prediction
-- Customer Segmentation
-- Gojek Review Insight
-- Sales Forecasting
+TRIPIN uses rule- and constraint-based planning; it is not presented as a trained AI model. The QR ordering demo uses simulated payments. Classification of labels derived from clustering is distinguished from real-world financial risk prediction.
 
-## Menjalankan Project
+## Preview
 
-```powershell
-cd Portfolio
-php artisan serve
-```
+Serve the repository root with any static HTTP server, then open `index.html`. No build is required for the published site.
 
-Atau jalankan:
+For the separate Laravel implementation, install its dependencies and run `php artisan serve`.
 
-```powershell
-.\run-portfolio.ps1
-```
+## Publishing
 
-Lalu buka:
+Pushes to `main` trigger `.github/workflows/deploy-pages.yml`. Check the Actions result before treating a change as published.
 
-`http://127.0.0.1:8000`
+Content is curated from repository documentation, not automatically synchronized with GitHub.
