@@ -3,20 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muhammad Fajri | Data Science, AI & Software</title>
+    <title>Muhammad Fajri | Data Science, AI & Backend</title>
     <meta
       name="description"
-      content="Data Scientist portfolio of Muhammad Fajri with machine learning, forecasting, NLP, data science projects, and a structured backend foundation."
+      content="Portofolio Muhammad Fajri, mahasiswa Informatika Universitas Telkom. Jelajahi 16 proyek Data Science, AI, machine learning, web, dan backend."
     />
+    <meta name="theme-color" content="#111916" />
+    <meta property="og:title" content="Muhammad Fajri | Data Science, AI & Backend" />
+    <meta property="og:description" content="Mengolah data. Membangun solusi. Jelajahi proyek dan pengalaman Muhammad Fajri." />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://muhfajri24.github.io/Portofolio/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261109-1" />
+    <link rel="stylesheet" href="style.css?v=20261220-1" />
   </head>
   <body>
+    <a class="skip-link" id="skip-link" href="#main-content">Langsung ke konten</a>
     <div class="page-glow" aria-hidden="true"></div>
     <div class="page-grid" aria-hidden="true"></div>
     <div class="page-noise" aria-hidden="true"></div>
@@ -61,17 +67,18 @@
       </div>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero section" id="home">
         <div class="hero-copy" data-reveal>
           <p class="eyebrow" id="hero-eyebrow">Data Scientist Portfolio</p>
           <h1 id="hero-name">Muhammad Fajri</h1>
-          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-role" id="hero-role">Mengolah data. Membangun solusi.</p>
           <p class="hero-summary" id="hero-summary"></p>
           <div class="hero-highlights" id="hero-highlights"></div>
 
           <div class="hero-actions">
-            <a class="button button-primary" id="github-button" target="_blank" rel="noreferrer">
+            <a class="button button-primary" id="view-projects" href="#featured">Jelajahi proyek ↗</a>
+            <a class="button button-secondary" id="github-button" target="_blank" rel="noreferrer">
               <span id="github-button-text">Lihat GitHub</span>
             </a>
             <a class="button button-secondary" id="linkedin-button" target="_blank" rel="noreferrer">
@@ -88,7 +95,7 @@
 
           <aside class="profile-card" id="profile-card">
             <div class="profile-image-wrap">
-              <img id="profile-image" class="profile-image" src="" alt="Foto profil Muhammad Fajri" />
+              <img id="profile-image" class="profile-image" src="./Profile.jpeg" width="720" height="850" alt="Foto profil Muhammad Fajri" />
             </div>
 
             <div class="profile-card-body">
@@ -152,6 +159,14 @@
         <div class="education-grid" id="education-list"></div>
       </section>
 
+      <section class="section featured-section" id="featured">
+        <div class="section-heading">
+          <p class="eyebrow" id="featured-eyebrow">Karya Pilihan</p>
+          <h2 id="featured-heading">Tiga sudut pandang. Satu rasa ingin tahu.</h2>
+          <p class="section-description" id="featured-description"></p>
+        </div>
+        <div class="featured-grid" id="featured-list"></div>
+      </section>
       <section class="section" id="projects">
         <div class="section-heading" data-reveal>
           <p class="eyebrow" id="projects-eyebrow">Project</p>
@@ -161,7 +176,9 @@
 
         <div class="project-toolbar" data-reveal>
           <p class="project-filter-label" id="project-filter-label"></p>
-          <div class="project-filters" id="project-filters"></div>
+          <label class="search-label" for="project-search"><span id="search-label">Cari proyek</span><input id="project-search" class="project-search" type="search" placeholder="Nama, teknologi, atau topik…" /></label>
+        </div>
+        <div class="project-filters" id="project-filters" role="group" aria-label="Project filters">
         </div>
 
         <div class="project-grid" id="project-list"></div>
@@ -184,7 +201,8 @@
       <p id="footer-text"></p>
     </footer>
 
-    <script src="script.js?v=20261109-1"></script>
+    <noscript><p>Aktifkan JavaScript untuk menjelajahi proyek, atau kunjungi <a href="https://github.com/muhfajri24">GitHub Muhammad Fajri</a>.</p></noscript>
+    <script src="script.js?v=20261220-1"></script>
   </body>
 </html>
 
