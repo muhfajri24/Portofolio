@@ -211,6 +211,15 @@ return [
                 ],
             ],
             [
+              "period" => "Jul 2026 - Sep 2026",
+              "role" => "AI Engineer / Software Engineer Intern",
+              "company" => "Telkom University",
+              "description" => "Mengembangkan chatbot Telegram yang terintegrasi dengan aplikasi web untuk penjadwalan sidang tugas akhir.",
+              "highlights" => [
+                "SiTa memadukan FastAPI dan OR-Tools CP-SAT untuk menyusun jadwal berdasarkan ketersediaan dosen."
+              ]
+            ],
+            [
                 'period' => 'Jan 2026 - Mei 2026',
                 'role' => 'Magang Backend Developer',
                 'company' => 'Telkom Indonesia',
@@ -253,6 +262,15 @@ return [
                     'Aligns organizational oversight with institutional goals.',
                     'Coordinates with councils and committees to sustain program execution.',
                 ],
+            ],
+            [
+              "period" => "Jul 2026 - Sep 2026",
+              "role" => "AI Engineer / Software Engineer Intern",
+              "company" => "Telkom University",
+              "description" => "Developed a Telegram chatbot integrated with a web application for thesis defense scheduling.",
+              "highlights" => [
+                "SiTa uses FastAPI and OR-Tools CP-SAT to schedule sessions around faculty availability."
+              ]
             ],
             [
                 'period' => 'Jan 2026 - May 2026',
